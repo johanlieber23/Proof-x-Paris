@@ -137,6 +137,7 @@ function featuredPanel(featured) {
 
 function homePage() {
   const { availableCategories, visible } = catalog();
+  const example = releases[0];
   return `<section class="frame hero" aria-label="Featured pre-orders">
     <div class="hero-stage">${featuredPanel(featuredCampaign)}</div>
     <div class="featured-index" role="group" aria-label="Choose a featured campaign">
@@ -149,7 +150,18 @@ function homePage() {
       <div class="filters" role="group" aria-label="Filter campaigns">${availableCategories.map((category) => `<button class="filter" type="button" data-filter="${category}" aria-pressed="${filter === category}">${category}</button>`).join('')}</div>
     </div>
     <div class="release-grid">${visible.map(card).join('')}</div>
-    <div class="catalog-footer"><p>A deposit shows how many people are willing to reserve what you’re building. Try a simulated pre-order with one of these Launch Day campaigns.</p><a class="text-link" href="#proof/${releases[0].id}">See how reservations are counted</a></div>
+  </section>
+  <section class="frame proof-intro" aria-labelledby="proof-intro-title">
+    <div class="proof-intro-copy">
+      <h2 id="proof-intro-title">Who’s ready to buy?</h2>
+      <p>Give early customers a way to reserve with a deposit. Proof counts one confirmed reservation per account, per campaign.</p>
+      <a class="text-link" href="#proof/${example.id}">Open the example report <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="proof-preview">
+      <p class="kicker">${escaped(example.title)} · Test mode</p>
+      <p class="proof-preview-count">${example.sample}</p>
+      <p class="proof-preview-label">Sample reservations</p>
+    </div>
   </section>`;
 }
 
