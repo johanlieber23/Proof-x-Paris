@@ -149,7 +149,7 @@ function homePage() {
       <div class="filters" role="group" aria-label="Filter campaigns">${availableCategories.map((category) => `<button class="filter" type="button" data-filter="${category}" aria-pressed="${filter === category}">${category}</button>`).join('')}</div>
     </div>
     <div class="release-grid">${visible.map(card).join('')}</div>
-    <div class="catalog-footer"><p>Example campaigns for the Paris Launch Day demo.</p><a class="text-link" href="#proof/${releases[0].id}">Sample proof report</a></div>
+    <div class="catalog-footer"><p>A deposit shows how many people are willing to reserve what you’re building. Try a simulated pre-order with one of these Launch Day campaigns.</p><a class="text-link" href="#proof/${releases[0].id}">See how reservations are counted</a></div>
   </section>`;
 }
 
@@ -195,7 +195,7 @@ function proofPage(campaign) {
       </dl>
     </article>
     <div class="proof-actions"><button class="button button-dark" type="button" data-action="copy">Copy proof link</button><a class="button" href="#board">View demand board</a></div>
-    <p class="info-note">No money was charged. This local demo stores reservations and custom campaigns in this browser.</p>
+    <p class="info-note">Each demo account counts once per campaign. Test reservations and custom campaigns stay in this browser. No money is charged.</p>
   </div></div>`;
 }
 
