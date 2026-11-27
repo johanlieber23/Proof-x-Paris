@@ -9,7 +9,7 @@ Proof is een pre-orderdemo voor founders op Launch Day in Parijs. Publiceer een 
 Start de demo lokaal vanuit de repo:
 
 ```powershell
-python -m http.server 4173 --bind 127.0.0.1 --directory proof-frontend-demo
+python -m http.server 4173 --bind 127.0.0.1
 ```
 
 Open [Proof](http://127.0.0.1:4173/). Betalingen en campagneconcepten zijn gesimuleerd. De echte integraties staan in de techstack.
